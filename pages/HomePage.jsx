@@ -1,24 +1,56 @@
+import AppHeader from '../components/AppHeader';
 export default function HomePage() {
     return (
         <>
-            <div class="collapse" id="navbarToggleExternalContent" data-bs-theme="dark">
-                <div class="bg-dark p-4">
-                    <ul>
+            <AppHeader />
 
-                        <li class="text-body-emphasis h4"> <a href="/">Homepage</a> </li>
-                        <li class="text-body-secondary"> <a href="/About">About</a>  </li>
-                    </ul>
+            {/* main */}
+            <main>
+                <div className="container my-3">
+                    <div className="card" style={{ width: '18rem' }}>
+                        <img className="card-img-top" src={null} alt="Immagine non disponibile" />
+                        <div className="card-body">
+                            <h5 className="card-title">Card title</h5>
+                            <p className="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                            <a href="/about" className="btn btn-primary">Go somewhere</a>
+                        </div>
+                    </div>
                 </div>
-            </div>
-            <nav class="navbar navbar-dark bg-dark">
-                <div class="container-fluid">
-                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarToggleExternalContent" aria-controls="navbarToggleExternalContent" aria-expanded="false" aria-label="Toggle navigation">
-                        <span class="navbar-toggler-icon"></span>
-                    </button>
+            </main>
+
+            <main>
+                <div className="container my-3">
+                    <div className="card" style={{ width: '18rem' }}>
+                        <img className="card-img-top" src={null} alt="Immagine non disponibile" />
+                        <div className="card-body">
+                            <h5 className="card-title">Card title</h5>
+                            <p className="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                            <a href="/about" className="btn btn-primary">Go somewhere</a>
+                        </div>
+                    </div>
                 </div>
-            </nav>
+            </main>
 
+            <hr />
 
+            {/* footer */}
+            <footer>
+                <ul>
+                    <li>homepage</li>
+                    <li>about</li>
+                    <li>more</li>
+                </ul>
+                <ul>
+                    <li>homepage</li>
+                    <li>about</li>
+                    <li>more</li>
+                </ul>
+                <ul>
+                    <li>homepage</li>
+                    <li>about</li>
+                    <li>more</li>
+                </ul>
+            </footer>
         </>
     )
 }

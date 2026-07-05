@@ -16,9 +16,9 @@
 // In ultimo, effettuiamo una chiamata AJAX dalla pagina di dettaglio per ottenere il dettaglio di un singolo film, comprese le sue recensioni
 
 import { BrowserRouter, Routes, Route } from "react-router-dom"
-import AppHeader from "./assets/components/AppHeader"
-import AppMain from "./assets/components/AppMain"
-import AppFooter from "./assets/components/AppFooter"
+import AppHeader from "../components/AppHeader"
+import AppMain from "../components/AppMain"
+import AppFooter from "../components/AppFooter"
 import HomePage from "../pages/HomePage"
 import AboutPage from "../pages/AboutPage"
 function App() {
@@ -32,10 +32,6 @@ function App() {
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/about" element={<AboutPage />} />
-
-
-
-
         </Routes>
 
       </BrowserRouter>
