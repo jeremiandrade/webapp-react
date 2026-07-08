@@ -2,7 +2,23 @@ export default function AppFooter() {
     return (
         <>
 
-            <main>footer</main>
+            <footer>
+                <ul>
+                    <li>homepage</li>
+                    <li>about</li>
+                    <li>more</li>
+                </ul>
+                <ul>
+                    <li>homepage</li>
+                    <li>about</li>
+                    <li>more</li>
+                </ul>
+                <ul>
+                    <li>homepage</li>
+                    <li>about</li>
+                    <li>more</li>
+                </ul>
+            </footer>
         </>
     )
 }
